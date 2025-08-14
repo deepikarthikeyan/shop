@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+*:focus{
+    outline: none;
+}
+body{
+position: relative;
+width: 100%;
+min-height: 100vh;
+height: auto;
+display: flex;
+justify-content: center;
+align-items: center;
+background: url('/public/image/blur1.jpg');
+background-size: cover;
+background-position: center;
+font-family: 'roboto', sans-serif;
+
+}
+.container{
+    position: absolute;
+    width: 1000px;
+    height: 900px;
+    display:flex ;
+    
+    align-items: center;
+  }
+  .container span{
+    position: absolute;
+    left: 8%;
+    width: 22px;
+    height: 6px;
+    background: rgb(10, 10, 10);
+    border-radius:8px;
+    transform-origin: 128px;
+    transform: scale(2.2)rotate(calc(var(--i) * (360deg / 50)));
+    animation: animateBlink 3s linear infinite ;
+    animation-delay: calc(var(--i)*(3s/50));
+  }
+
+  @keyframes animateBlink{
+    0%{
+      background: rgb(12, 110, 3);
+
+    }
+    25%{
+      background: #c96 508d5;
+    }
+  } 
+.form{
+    width: 400px;
+    height: auto;
+    color: aliceblue;
+    font-family: 'roboto', sans-serif;
+    
+}
+.heading{
+    text-transform: capitalize;
+    text-align: center;
+    font-size: 80px;
+    font-weight: 300;
+    margin-bottom: 50px;
+    opacity: 0;
+}
+input,.submit-btn{
+    opacity: 0;
+    width: 80%;
+    height: 35px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 5px;
+    background: rgb(22, 21, 24);
+    border: none;
+    color: aliceblue;
+    padding: 15px;
+    transition: .5s;
+    text-transform: capitalize;
+
+
+}
+input::placeholder{
+    color:aliceblue;
+
+}
+input:focus{
+    background: rgb(224, 219, 219);
+    color: black;
+}
+input:focus::placeholder{
+    color: black;
+}
+.submit-btn{
+    width: auto;
+    padding: 0 20px;
+    cursor: pointer;
+    margin: 50px auto 0;
+    opacity: 0;
+}
+.link{
+    text-align: center;
+    text-transform: capitalize;
+    text-decoration: none;
+    color: black;
+    display: block;
+    margin: 30px auto;
+    opacity: 0;
+}
+.link:hover{
+    color: aliceblue;
+}
+.alert-box{
+    position: absolute;
+    top: -100%;
+    left: 50%;
+    transform: translateX(-50%);
+    min-width: 150px;
+    max-width: 90%;
+    width: auto;
+    height: auto;
+    padding: 10px;
+    text-transform: capitalize;
+    background: orangered;
+    border-top: 10px solid red;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    color: aliceblue;
+    font-family: 'roboto',sans-serif;
+    text-align: center;
+    transition: 1s;
+
+}

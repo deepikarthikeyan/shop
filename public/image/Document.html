@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<!-- saved from url=(0034)http://127.0.0.1:5500/profile.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+          margin: 0;
+          padding: 0;
+          box-sizing:border-box ;
+          font-family:'Times New Roman', Times, serif;
+        } 
+        
+          body{
+            
+            background-image:url("./images/laptop.png");
+           }
+          .container-fluid{
+width:600px;
+flex-direction: column;
+align-items: center;
+position:absolute;
+top:40%;
+left:35%;
+transform: translate(-50,-50%);
+display:flex;
+background:rgb(19, 30, 32);
+padding:30px;
+box-shadow: rgb(4, 24, 22);
+
+
+
+
+
+          }
+  .container-fluid:hover{
+    box-shadow: 0 0 50px rgb(1, 19, 16),
+    
+    0 0 100px rgb(0, 174, 255);
+    cursor: pointer;
+   
+     }
+          nav{
+            width:100%;
+            height:50px;
+            background:white;
+            padding:0px 20px;
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+          }
+          nav .logo{
+            font-weight: 500px;
+            font-size: 20px;
+            font-family: 'Times New Roman', Times, serif;
+            color:rgb(15, 75, 45);}
+            nav .logo:hover{
+            text-decoration: underline;
+            color: darkgreen;
+            text-shadow: 0 0 50px rgb(1, 19, 16),
+    0 0 100px rgb(0, 174, 255);
+    cursor: pointer; }
+          
+          nav .menu a{
+            margin: 10px 10px;
+            text-decoration: none;
+            font-size: 20px;
+            color :brown;
+          }
+          nav .menu a:hover{
+            text-decoration: underline;
+            color: darkgreen;
+            text-shadow: 0 0 50px rgb(1, 19, 16),
+    
+    0 0 100px rgb(0, 174, 255);
+    cursor: pointer; }
+    .container-fluid h2,.container-fluid h3{
+font-weight: 400;
+
+    }
+    .container-fluid img{
+width: 200px;
+    }
+          
+
+          </style>
+           </head>
+        
+
+<body>
+    <nav>
+        <div class="logo">welcome</div>
+        <div class="menu">
+            <a href="http://127.0.0.1:5500/home.html">Home</a>
+            <a href="http://127.0.0.1:5500/register.html">Register</a>
+            <a href="http://127.0.0.1:5500/login.html">Login</a>
+            <a href="http://127.0.0.1:5500/profile.html">Profile</a>
+        <a href="http://127.0.0.1:5500/profile.html#">Logout</a>
+        </div>
+    </nav>
+    <div class="container-fluid">
+        <h2>User Profile</h2>
+        <img src="./Document_files/profilecartoon.jpg">
+        <h3>Name : User Full Name</h3>
+        <h3>Email: User Email</h3>
+    </div>
+        
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
